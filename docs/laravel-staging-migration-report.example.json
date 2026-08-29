@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "environment": "staging",
+  "executor": "laravel",
+  "generatedAt": "2026-08-28T00:00:00.000Z",
+  "datasets": {
+    "stores": 0,
+    "customers": 0,
+    "loyaltyAccounts": 0,
+    "ledgerEntries": 0,
+    "walletPasses": 0,
+    "subscriptions": 0,
+    "invoices": 0,
+    "auditLogs": 0
+  },
+  "integrity": {
+    "crossTenantViolations": 0,
+    "orphanedLoyaltyAccounts": 0,
+    "orphanedLedgerEntries": 0,
+    "orphanedWalletPasses": 0,
+    "orphanedInvoices": 0
+  }
+}

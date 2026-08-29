@@ -1,0 +1,6 @@
+{
+  "name": "TreuePass",
+  "description": "Digitale Stempelkarten und Treueprogramm-Plattform mit Kunden-Wallet, Kassen-Scanner und Händler-Portal für Cafés.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

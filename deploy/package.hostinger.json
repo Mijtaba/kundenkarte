@@ -1,0 +1,38 @@
+{
+  "name": "treuepass",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "main": "app.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node -e \"console.log('Prebuilt TreuePass bundle: build step skipped on host.')\"",
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "@tailwindcss/vite": "^4.1.14",
+    "@types/canvas-confetti": "^1.9.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "canvas-confetti": "^1.9.4",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "html5-qrcode": "^2.3.8",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "nodemailer": "^9.0.6",
+    "passkit-generator": "^3.4.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^6.2.3"
+  },
+  "overrides": {
+    "passkit-generator": {
+      "joi": "17.13.4",
+      "node-forge": "1.4.0"
+    }
+  }
+}
